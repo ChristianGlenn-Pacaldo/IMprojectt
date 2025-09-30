@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/JENELYN%20INOC/IMPROJECTS/frontend/app/home/page.jsx"],"sourcesContent":["\"use client\";\r\n\r\nexport default function HomePage() {\r\n  return (\r\n    <div\r\n      className=\"flex items-center justify-center min-h-screen bg-black\"\r\n      style={{\r\n        backgroundImage:\r\n          \"url('https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGN6dXQ5ZDFtZ25yaGhvNWgya3R0cmc3NHY0NnFtMWE1bHlrM2F3YSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eIV8AvO3EC3xhscTIW/giphy.gif')\",\r\n        backgroundPosition: \"center\",\r\n      }}\r\n    >\r\n        <button\r\n          onClick={() => router.push(\"/profile\")}\r\n          className=\"bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded-lg transition\"\r\n        >\r\n          Back to Profile\r\n        </button>\r\n      {/* Overlay para medyo dark kung gusto nimo */}\r\n      <div className=\"absolute inset-0 bg-black/40\"></div>\r\n    </div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;AAAA;;AAEe,SAAS;IACtB,qBACE,6LAAC;QACC,WAAU;QACV,OAAO;YACL,iBACE;YACF,oBAAoB;QACtB;;0BAEE,6LAAC;gBACC,SAAS,IAAM,OAAO,IAAI,CAAC;gBAC3B,WAAU;0BACX;;;;;;0BAIH,6LAAC;gBAAI,WAAU;;;;;;;;;;;;AAGrB;KApBwB","debugId":null}}]
+}
